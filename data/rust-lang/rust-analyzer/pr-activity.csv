@@ -1,4 +1,5 @@
 is:open updated:{{param|relative_date}},>1|today,3..1|last 3 days,7..4|last week,14..8|last 2 weeks,30..15|last month,<30|more than a month
+2026-12-24,1,6,14,10,21,99
 2026-12-23,5,6,14,7,20,97
 2026-12-22,4,7,15,10,19,96
 2026-12-21,5,6,7,12,18,97
