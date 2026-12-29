@@ -1,4 +1,5 @@
 is:open updated:{{param|relative_date}},>1|today,3..1|last 3 days,7..4|last week,14..8|last 2 weeks,30..15|last month,<30|more than a month
+2026-12-29,91,61,123,141,167,941
 2026-12-28,50,83,127,155,180,944
 2026-12-27,63,87,107,150,190,938
 2026-12-26,64,103,75,120,190,926
